@@ -1,0 +1,13 @@
+{
+  "https://www.exemplo-loja.com.br/produtos": {
+    "product_selector": ".product-card",
+    "fields": {
+      "nome": ".product-name",
+      "preco": ".product-price"
+    },
+    "scroll_required": true,
+    "scroll_iterations": 2,
+    "script": false,
+    "script_code": ""
+  }
+}
